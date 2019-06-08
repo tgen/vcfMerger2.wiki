@@ -37,13 +37,13 @@ we only tested our vcfMerger2 tool with version 3.6.0 of Python ; feedback appre
  ##### Python Modules 
 Enumeration of the non-builtin-python modules' used while testing vcfMerger2 with their associated version
 
-    - cyvcf2==0.8.4
-    - intervene==0.6.4
-    - argparse==1.1
-    - json==2.0.9
-    - logging==0.5.1.2
-    - Pillow==6.0.0
-    - natsort==5.0.3
+    - cyvcf2 (0.8.4)
+    - intervene (0.6.4)
+    - argparse (1.1)
+    - json (2.0.9)
+    - logging (0.5.1.2)
+    - Pillow (6.0.0)
+    - natsort (5.0.3)
 
 Built-in modules
     
