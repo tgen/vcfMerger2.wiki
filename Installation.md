@@ -31,27 +31,36 @@ After installing, you may delete the test_data directory unless you want to run 
 - sed 
 
 #### Python
-- python 3.6.0 or up
- ##### Modules 
-    - cyvcf2 (tested with versions: 0.8.2 or 0.8.4 ; other versions not tested and not recommended)
-    - intervene
+- python 3.6.0 or up  
+
+we only tested our vcfMerger2 tool with version 3.6.0 of Python ; feedback appreciated if you have succesfully use a different version of Python along with different newer versio of the python modules)
+ ##### Python Modules 
+Enumeration of the non-builtin-python modules' used while testing vcfMerger2 with their associated version
+
+    - cyvcf2==0.8.4
+    - intervene==0.6.4
+    - argparse==1.1
+    - json==2.0.9
+    - logging==0.5.1.2
+    - Pillow==6.0.0
+    - natsort==5.0.3
+
+Built-in modules
+    
     - collections
-    - argparse
     - getopt
     - gzip
-    - json
-    - logging
-    - Pillow
-    - natsort
     - shutil
     - subprocess
     - sys, os, time, re 
     - warnings
     
 #### Other Tools
-- samtools 1.7 or up
-- bcftools 1.7 or up
-- bedtools 2.26.0 or up
+- samtools 1.7 or up (tested with 1.7 and 1.9)
+- bcftools 1.7 or up  (tested with 1.7 and 1.9)
+- bedtools 2.26.0 or up (tested with 2.26.0)
 - vt v0.57721 or up (tests done with v0.57721)
-- snpSift 4.3t or up (snpSift.jar)
+- snpSift 4.3t or up (snpSift.jar ; tested with 4.2 and 4.3t)
 
+
+#### Addendum
