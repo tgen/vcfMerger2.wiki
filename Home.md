@@ -8,10 +8,31 @@
 # What is vcfMerger2?
 **vcfMerger2 is a tool for merging from 2 to N vcfMerger2-specs vcf files**. 
 
-# How vcfMerger2 operates?
+## How vcfMerger2 operates?
+vcfMerger2 takes either raw or vcfMerger2-ready vcfs from different variant callers and merge them losslessly.
+This merging process is the CORE of vcfMerger2 tool.
 
-vcfMerger2 inputs are raw vcfs outputted from variant callers.
+## vcfMerger2 Core Tool
+![flowchart](/vcfMerger2.Core.Functionality.png)
+###### This is the **CORE** functionnality of the vcfMerger2 tool
+###### when user already has vcfMerger2-merge-ready VCFs, running vcfMerger2 executable is as easy as pie
+###### The example [Example_1](#Example_1) and [Example 2](#Example_2) in QuickStart section show you the two main cases you will encounter
+ 
 
+## What are "up-to vcfMerger2-specifications vcfs" a.k.a vcfMerger2-ready vcfs?
+In order to merge the vcf from different tools, common information within the `FORMAT` field is required. Here we have 
+decided to have the following four flags present in the FORMAT columns of the merged vcf, `GT`,`DP`,`AR` and `AD`. 
+These four fields are fields defined in the VCF specifications and are often the fields used for filtering variants.
+
+In order to get these four fields in the merged vcf, these fields MUST be present in the input vcfs. Unfortunately, not all 
+of these fields are present in the `FORMAT` columns of the vcfs outputted by variant callers. 
+ 
+To add these fields to the vcfs before merging them, **we provide** scripts 
+that bring up to vcfMerger2 specifications teh vcfs from some variant callers. [ see Utilities section ] 
+
+
+
+## vcfMerger2 Utilities
 Before merging the vcfs' data, each vcf file MUST be brought up to vcfMerger2 specifications. These specs follow vcf specifications but has one specific requirement.
 The `FORMAT` fields must contain expected flags.
 
@@ -19,16 +40,4 @@ vcfMerger2 team has provided scripts to bring vcfs up to vcfMerger2 specs. So fa
 
 vcfMerger2-upto-spces vcfs are merged. The merging is lossless by default (bigger vcfs). Lossless means the merged vcf 
 will contain ALL the information from **ALL** the inputs vcfs
-
-
-# How to Install 
-Three ways:
-1. download the git repository as a compressed archived, uncompressed and untar the archive, then optionally update your `PATH` with the command  `export PATH=/install_directory/vcfMerger2/bin/:${PATH}` 
-2. clone the repository and add the bin directory to your `PATH` as described above. 
-3. clone a specific release version of vcfMerger2, such as for instance for the version 0.6.2-beta, the following command `git clone git@github.com:tgen/vcfMerger2.git --release  0.6.1-beta` 
-or
-`git clone https://github.com/tgen/vcfMerger2.git --release  0.6.1-beta`
-
-
-After installing, you may delete the test_data directory unless you want to run the demo script. 
 
