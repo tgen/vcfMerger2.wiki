@@ -43,7 +43,8 @@
                         consider the inputs VCFs as GERMLINE only VCFs (and not somatic)
                         This implies using the right toolnames associated to germline calls. as of 2019, we implemented
                         preprocessing for three (3) germline variants callers: HaplotypeCaller, Freebayes and and Deepvariant.
-                        (see exact name using --list-tools )
+                        (see exact name using --list-tools ) ; WARNING: This Feature is still under high development and must be use at your own risks.
+                        By default, vcfMerger2 considers inputs vcfs as somatic vcfs. if you merge germline vcfs, you must enable this option. 
 
   `--germline-snames`
                         ordered list of sample name(s) that should be present in the VCF beyond column 9.
