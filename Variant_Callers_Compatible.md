@@ -3,17 +3,17 @@
 
 ### Somatic Variant Callers
 
-- lancet (1.0.7)
-- mutect2 ()
-- strelka2 (2.9.10)
-- verdictjava (1.6.0)
+- lancet ([1.0.7](https://github.com/nygenome/lancet/releases))
+- mutect2 ([4.0.8.1](https://software.broadinstitute.org/gatk/download/))
+- strelka2 ([2.9.10](https://github.com/Illumina/strelka/releases))
+- vardictjava ([1.6.0](https://github.com/AstraZeneca-NGS/VarDictJava/releases))
 
 ### Germline Variant Callers [feature under development]
-- deepvariant
-- freebayes
-- haplotypecaller
-- samtools
-- strelka2  
+- deepvariant (0.8.0)
+- freebayes (1.2)
+- haplotypecaller (4.0.8.1)
+- samtools (1.9)
+- strelka2 (2.9.10) 
 
 <br/><br/> 
 **Note:**  The value in parenthesis is the version of the tool from which we got the [RAW VCF](Glossary) that was used for developing vcfMerger2 ; 
@@ -23,5 +23,5 @@ New fields or flags will not impact vcfMerger2
 ***
 ### What to do if your variant caller is not listed?
 If your variant caller is not listed above, you can make their own `prep` script for your tool and then create a pull-request on github to ask vcfMErger2 Team to add it,
- or open an issue with keyword `improvement` as first line in bloc text and provide a full RAW VCF from your tool. 
+ or open an issue with keyword `improvement` as first line in bloc text and provide a full [RAW VCF](Glossary) from your tool. 
  

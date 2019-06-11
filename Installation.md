@@ -33,8 +33,9 @@ or
 
 we only tested our vcfMerger2 tool with version 3.6.0 of Python ; feedback appreciated if you have succesfully use a different version of Python along with different newer versio of the python modules)
  ##### Python Modules 
-Enumeration of the non-builtin-python modules' used while testing vcfMerger2 with their associated version
+Enumeration of the python modules' used while testing vcfMerger2 (associated version in parenthesis)
 
+###### non Built-in
     - cyvcf2 (0.8.4)
     - intervene (0.6.4)
     - argparse (1.1)
@@ -43,7 +44,7 @@ Enumeration of the non-builtin-python modules' used while testing vcfMerger2 wit
     - Pillow (6.0.0)
     - natsort (5.0.3)
 
-Built-in modules
+###### Built-in 
     
     - collections
     - getopt
@@ -53,7 +54,7 @@ Built-in modules
     - sys, os, time, re 
     - warnings
     
-#### Other Tools
+#### Other Tools 
 - samtools 1.7 or up (tested with 1.7 and 1.9)
 - bcftools 1.7 or up  (tested with 1.7 and 1.9)
 - bedtools 2.26.0 or up (tested with 2.26.0)
