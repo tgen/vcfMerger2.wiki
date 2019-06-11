@@ -47,4 +47,4 @@ or
 `python3 vcfMerger2.py --help`
 
   
-[top](#QuickStart)
+[top](#quickstart)
