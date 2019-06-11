@@ -25,7 +25,7 @@
                         vcf files; Important: This option is Mandatory ONLY and ONLY if the inputs vcfs are "RAW" vcfs. 
                         The PATH to the VCFs can be relative or absolute. If only the name is given, the vcf will be written in 
                         either the current working directory or in the directory defined using the option `-d`. 
-                        See [Example_1](https://github.com/tgen/vcfMerger2/wiki/Examples#Example_1) and see [QuickStart](https://github.com/tgen/vcfMerger2/wiki/QuickStart#QuickStart) section.
+                        See [Example_1](Examples#Example_1) and see [QuickStart](QuickStart) section.
                         
   `-o MERGED_VCF_OUTFILENAME, --merged-vcf-outfilename MERGED_VCF_OUTFILENAME` 
                         outfilename for the merge vcf (path can be relative or absolute; if name only, merged file will be written in working directory)

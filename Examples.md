@@ -35,7 +35,7 @@ Users can prepare tool-specific vcf by only running the sub-step of vcfMerger2 c
 The script called `prep_vcf.sh` allows you to specifically bring up to vcfMerger2-specs vcfs for the supported tools.
 This script can be called directly and run independently for each vcf and tool. 
 
-###### Example_2:  
+###### Example_3:  
 ```
 prep_vcf.sh 
 --toolname lancet 
@@ -44,7 +44,7 @@ prep_vcf.sh
 -g ./ref_genome/grch37.22.fa
 ``` 
 
-###### Example_3:  
+###### Example_4:  
 ```
 prep_vcf.sh 
 --toolname lancet 
@@ -60,10 +60,10 @@ prep_vcf.sh
 
 
 ## Examples for Advanced Users
-###### Example_4 (ALPHA VERSION: Germline calls instead of somatic ; adding acronyms to reduce file size):  
+###### Example_5 (ALPHA VERSION: Germline calls instead of somatic ; adding acronyms to reduce file size):  
 `vcfMerger2.py -g ${REF_GENOME}  --toolnames "haplotypecaller|freebayes|samtools" --vcfs "testFile_HC.100000lines.vcf|testFile_FB.100000lines.vcf|testFile_ST.100000lines.vcf" --prep-outfilenames "HC_prep.vcf|FB_prep.vcf|ST_prep.vcf" --germline  --germline-snames "HAPI_0001_000001_OV_Whole_T1_TSWGS_A28333" -o "merged_germline_calls_3tools.vcf" -a "HC|FB|ST"`
 
-###### Example_5 (using filtering options [here both filtering options are being used]):
+###### Example_6 (using filtering options [here both filtering options are being used]):
 ```
 vcfMerger2.py 
 --toolnames "strelka2|mutect2|lancet|octopus" 
@@ -79,7 +79,7 @@ vcfMerger2.py
 --do-venn
 ```
 
-###### Example_6 (same as Example_5, but each vcf is filtered independently using different Field or flags ):
+###### Example_7 (same as Example_6, but each vcf is filtered independently using different Field or flags ):
 ```
 vcfMerger2.py 
 --toolnames "strelka2|mutect2|lancet|octopus" 
@@ -95,4 +95,4 @@ vcfMerger2.py
 --do-venn
 ```
 
-**Note:** In Example_6 `--filter` is a piped-delimited list with one filtering per tool ;    
+**Note:** In Example_7 `--filter` is a piped-delimited list with one filtering per tool ;    

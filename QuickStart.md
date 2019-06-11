@@ -5,7 +5,7 @@ The core utility and main purpose of that tool is to MERGE VCFs information into
 
 ### The Simplest way to run vcfMerger2
 
-The easiest way to use vcfMerger2 is to call on the `vcfMerger2.py` script in `bin` directory (normally in your `PATH`; See [Installation](#https://github.com/tgen/vcfMerger2/wiki#Installation)  
+The easiest way to use vcfMerger2 is to call on the `vcfMerger2.py` script in `bin` directory (normally in your `PATH`; See [Installation](Installation)  
 vcfMerger2 can merge from 2 to N VCFs files. 
 
 In most cases, you will have raw vcfs outputted by variant callers and run the command as shown in Example 1.  

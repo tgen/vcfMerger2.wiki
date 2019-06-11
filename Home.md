@@ -15,7 +15,7 @@ This merging process is the CORE of vcfMerger2 tool.
 ## vcfMerger2 Core Tool
 ![flowchart](https://github.com/tgen/vcfMerger2/blob/master/images/vcfMerger2_Flowchart_Core_Functionality.rawVCF.png)
 ###### This is the **CORE** functionnality of the vcfMerger2 tool: Merging N vcfs.
-###### [Example_1](https://github.com/tgen/vcfMerger2/wiki#Examples#Example_1) and [Example 2](https://github.com/tgen/vcfMerger2/wiki#Examples#Example_2) in [QuickStart](https://github.com/tgen/vcfMerger2/wiki#QuickStart) section show you the *two main cases* you will encounter
+###### [Example_1](Examples#Example_1) and [Example 2](Examples#Example_2) in [QuickStart](QuickStart) section show you the *two main cases* you will encounter
  
 
 
@@ -26,7 +26,7 @@ These specs follow vcf specifications but has one specific requirement.
 The `FORMAT` fields must contain expected flags.
 
 vcfMerger2 team has provided scripts to bring vcfs up to vcfMerger2 specs. 
-So far, there are only few supported variant caller tools. See [Variant_Callers_Compatible](https://github.com/tgen/vcfMerger2/wiki#VCFs_Compatible_Variant_Callers) wiki page    
+So far, there are only few supported variant caller tools. See [Variant_Callers_Compatible](Variant_Callers_Compatible) wiki page    
 
 Beside the preparation of vcfs, vcfMerger2 tool provides: 
 - a way of creating venn diagrams or upset plots
