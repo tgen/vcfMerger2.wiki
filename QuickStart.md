@@ -42,8 +42,8 @@ quick details about the options used above:
 ### Help and Options
 To get the full list of options of vcfMerger2, run: 
 
-`python vcfMerger2.py --help`
-
+`python vcfMerger2.py --help`  
+or  
 `python3 vcfMerger2.py --help`
 
   

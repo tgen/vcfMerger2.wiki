@@ -1,10 +1,12 @@
 
 # Examples
 
-**Note:** In all the following example, you must replace the values for each option with your own value(s); These are only examples
-and do not represent example you can run.
+**Note_1:** In all the following examples, you must replace the values for each option with your own value(s); These are only examples
+and do not represent example you can run.  
+**Note_2:** Example_1 is the MAIN CORE command line users should use in most cases; The other Example are for a more advanced use or for users who want to run the preparation of vcf and the merging step on their own  
 
 ###### Example_1  
+This Example represent the CORE example and easiest way to merge VCFs using vcfMerger2.
 ``` 
 vcfMerger2.py    
 -d ${DIROUT}
@@ -17,6 +19,9 @@ vcfMerger2.py
 -o merged.vcf 
 ```
 
+***
+***
+The following commands are given as examples for advanced use of vcfMerger2 mostly 
 ###### Example_2
 ```
 vcfMerger2.py
@@ -32,7 +37,7 @@ vcfMerger2.py
 
 ___
 The most important feature in the Example_2 command above is the type of input vcf that *must* be used. 
-"vcfMerger2-prepped-ready" or "vcfMerger2-Ready" is the most important term here (see Glossary). This means all the inputs VCFs must be to specs before merging.
+"vcfMerger2-prepped" ( or aka vcfMerger2-prepped-ready" or aka "vcfMerger2-ready") is the most important term here (see [Glossary](Glossary)). This means all the inputs VCFs must be to specs before merging.
 This implies:
 * vcfs must already be to VCF specifications version v4.2 or later 
 * vcf must contain the contigs information in the header (same list of contig in each vcf is best)
@@ -113,3 +118,8 @@ vcfMerger2.py
 ```
 
 **Note:** In Example_7 `--filter` is a piped-delimited list with one filtering per tool ;    
+
+
+___
+#### MORE EXAMPLES TO COME SOON
+___

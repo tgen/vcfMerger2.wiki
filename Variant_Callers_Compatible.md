@@ -3,33 +3,25 @@
 
 ### Somatic Variant Callers
 
-- lancet
-- mutect2
-- strelka2 ()
-- verdictjava (v1.6.0)
+- lancet (1.0.7)
+- mutect2 ()
+- strelka2 (2.9.10)
+- verdictjava (1.6.0)
 
-### Germline Variant Callers
+### Germline Variant Callers [feature under development]
 - deepvariant
 - freebayes
 - haplotypecaller
 - samtools
-- strelka2
+- strelka2  
 
-___
-#### How to make vcfMerger2-ready VCFs independently 
+<br/><br/> 
+**Note:**  The value in parenthesis is the version of the tool from which we got the [RAW VCF](Glossary) that was used for developing vcfMerger2 ; 
+newer versions of these tools should work as long as their outputted VCFs have the SAME fields and/or flag required for vcfMerger2 ; 
+New fields or flags will not impact vcfMerger2  
 
-if vcfMerger2 accepts RAW vcfs directly as inputs, this is because, in the background, 
-vcfMerger2 can modify internally the given raw vcfs and update them to vcfMerger2 specs before merging;  
-To do so, vcfMerger2 Team developed scripts as utilities that can also be used independently of `vcfMerger2.py`.  
-Scripts have been developed for the above listed variant callers.  
-If the variant caller is not listed above, users can make their own `prep` script for their tool then create a pull-request on github, 
-or open an issue with keyword `improvement` as first line in bloc text. 
-    
-
-#### Independent Scripts to Prepare VCFs
-- To make  **somatic**  raw vcfs ready for vcfMerger2 merging step, the script `prep_vcf.sh` must be used  
-- To make  **germline**  raw vcfs ready for vcfMerger2 merging step, use `prep_vcf_germline.sh`  (features will be available later)
-
-These scripts can be found in the folders `prep_vcfs` and `prep_vcfs_germline` respectively  
-
-Usage Examples can be found in the [Examples](Examples#Example_2) page;  
+***
+### What to do if your variant caller is not listed?
+If your variant caller is not listed above, you can make their own `prep` script for your tool and then create a pull-request on github to ask vcfMErger2 Team to add it,
+ or open an issue with keyword `improvement` as first line in bloc text and provide a full RAW VCF from your tool. 
+ 

@@ -10,7 +10,7 @@
 The merging process is the CORE of vcfMerger2 tool.
 
 ## How vcfMerger2 operates?
-vcfMerger2 takes unprocessed or raw vcfs from different somatic variant callers and merge them losslessly.
+vcfMerger2 takes unprocessed or raw VCFs from different somatic variant callers and merge them losslessly.
 
 
 ## vcfMerger2 Core Tool
@@ -54,7 +54,8 @@ See [OptionsAndArguments](OptionsAndArguments) for more details about the option
 Beside Merging, vcfMerger2 tool provides additional features: 
 - preparing VCFs to get [vcfMerger2-prepped VCFs](Glossary) 
 - option to create venn diagrams or upset plots for the input VCFs
-- options to filter vcfs [advanced users]
+- options to filter VCFs [advanced users]
+- merging Germline VCFs [feature under development]
 
 For more details on the additional features, click [here](Extra_Features)
 
