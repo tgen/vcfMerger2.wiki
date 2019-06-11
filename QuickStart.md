@@ -3,15 +3,16 @@
 
 The core utility and main purpose of that tool is to MERGE VCFs information into one VCF without losing any data from the input vcfs
 
-### How to simply Merge VCFs
+### The Simplest way to run vcfMerger2
 
-The easiest way to use vcfMerger2 is to call on the `vcfMerge2.py` script in `bin` directory (normally in your `PATH`)  
-vcfMerger2 can merge from 2 to N vcfMerger2-upto-specs(#see section `What are "up-to vcfMerger2-specifications vcfs"?`) variants VCFs files. 
+The easiest way to use vcfMerger2 is to call on the `vcfMerger2.py` script in `bin` directory (normally in your `PATH`; See [Installation](#https://github.com/tgen/vcfMerger2/wiki#Installation)  
+vcfMerger2 can merge from 2 to N VCFs files. 
 
-In most cases, you will have raw vcfs outputted by variant callers and run the command as shown in Example 1.
+In most cases, you will have raw vcfs outputted by variant callers and run the command as shown in Example 1.  
+
 ### CASE 1: Inputs are RAW VCFs
 **Note:** What we mean by raw vcf is a vcf that a tool outputs, that is, a vcf that is not fully compatible for vcfMerger2. 
-If the VCF comes one of our vcfMerger2-compatible variant caller, vcfMerger2 will take care of making the vcf ready for Merging.
+If the VCF comes from one of our vcfMerger2-compatible variant caller, vcfMerger2 will take care of making the vcf ready for Merging.
 
 ###### Example_1  
 ``` 
