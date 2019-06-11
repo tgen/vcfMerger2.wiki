@@ -9,11 +9,11 @@
 - vardictjava ([1.6.0](https://github.com/AstraZeneca-NGS/VarDictJava/releases))
 
 ### Germline Variant Callers [feature under development]
-- deepvariant (0.8.0)
-- freebayes (1.2)
-- haplotypecaller (4.0.8.1)
-- samtools (1.9)
-- strelka2 (2.9.10) 
+- deepvariant ([0.8.0](https://github.com/google/deepvariant/releases))
+- freebayes ([1.2](https://github.com/ekg/freebayes/releases))
+- haplotypecaller ([4.0.8.1](https://software.broadinstitute.org/gatk/download/))
+- samtools ([1.9](http://www.htslib.org/download/))
+- strelka2 ([2.9.10](https://github.com/Illumina/strelka/releases)) 
 
 <br/><br/> 
 **Note:**  The value in parenthesis is the version of the tool from which we got the [RAW VCF](Glossary) that was used for developing vcfMerger2 ; 
