@@ -19,4 +19,4 @@ Here a complete vcfMerger2 flowchart summary of the steps from raw vcfs to merge
 ![flowchart](https://github.com/tgen/vcfMerger2/blob/master/images/vcfMerger2.flowchart.png)
  
 
-Examples of different cases are available in the Example section of the Wiki Pages
+Examples of different cases are available in the [Examples](#Examples) section of the Wiki pages
