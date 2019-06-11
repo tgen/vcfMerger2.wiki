@@ -2,21 +2,18 @@
 #QuickStart
 
 The core utility and main purpose of that tool is to MERGE VCFs information into one VCF without losing any data from the input vcfs
-
-### Help and Options
-To get the full list of options of vcfMerger2 tool, run: 
-
-`python vcfMerger2.py --help`
-
-
-### The Simplest way to run vcfMerger2
-
-The easiest way to use vcfMerger2 is to call on the `vcfMerger2.py` script in `bin` directory (normally in your `PATH`; See [Installation](Installation)  
 vcfMerger2 can merge from 2 to N VCFs files. 
 
-In most cases, you will have raw vcfs outputted by variant callers and run the command as shown in Example 1.  
 
-### CASE 1: Inputs are [RAW VCFs](Glossary)
+###The simplest way for running vcfMerger2
+
+The easiest way to use vcfMerger2 is: 
+1. to call on the `vcfMerger2.py` script in `bin` directory (normally in your `PATH`; ( See [Installation](Installation) )
+2. to use somatic [RAW VCFs](Glossary) from different variant caller as inputs
+
+
+
+### Inputs are [RAW VCFs](Glossary)
 
 ###### Example_1  
 ``` 
@@ -31,5 +28,25 @@ vcfMerger2.py
 -o merged.vcf 
 ```
 
+
 ***
+quick details about the options used above:  
+`-d` : Directory where the  temporary files will be written   
+`-g` : Reference Genome in FASTA format  
+`--toolnames` : ordered piped list of somatic variant caller toolnames; To see the list of tool compatible with vcfMerger2, click [here](Variants_Callers_Compatible)   
+`--vcfs` : ordered piped list of [RAW VCFs](Glossary) from compatible somatic variant callers  
+`--prep-outfilenames` : ordered piped list of Intermediate names for the vcfMerger2-prepped VCFs  
+`--normal-sname` : Name of the Constitutional Sample as defined in at least one of the given Somatic RAW VCF      
+`--tumor-sname` : Name of the Tumor Sample as defined in at least one of the given Somatic RAW VCF  
+`-o` : Name of the Final Merged VCF  
+***
+
+
+### Help and Options
+To get the full list of options of vcfMerger2, run: 
+
+`python vcfMerger2.py --help`
+
+`python3 vcfMerger2.py --help`
+
   

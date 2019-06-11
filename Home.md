@@ -6,32 +6,57 @@
 ***
 
 # What is vcfMerger2?
-**vcfMerger2 is a tool for merging from 2 to N vcfMerger2-specs vcf files**. 
+**vcfMerger2 is a tool for merging from 2 to N vcfMerger2-specs somatic vcf files**.  
+The merging process is the CORE of vcfMerger2 tool.
 
 ## How vcfMerger2 operates?
-vcfMerger2 takes either raw or vcfMerger2-ready vcfs from different variant callers and merge them losslessly.
-This merging process is the CORE of vcfMerger2 tool.
+vcfMerger2 takes unprocessed or raw vcfs from different somatic variant callers and merge them losslessly.
+
 
 ## vcfMerger2 Core Tool
 ![flowchart](https://github.com/tgen/vcfMerger2/blob/master/images/vcfMerger2_Flowchart_Core_Functionality.rawVCF.png)
-###### This is the **CORE** functionnality of the vcfMerger2 tool: Merging N vcfs.
-###### [Example_1](Examples#Example_1) and [Example 2](Examples#Example_2) in [QuickStart](QuickStart) section show you the *two main cases* you will encounter
+###### This is the **CORE** functionnality of the vcfMerger2 tool: Merging N vcfs from somatic variant callers.
+
  
+
+### The simplest way to run vcfMerger2
+
+``` 
+vcfMerger2.py  
+-d ${DIROUT}  
+-g ${REF_GENOME_FASTA} 
+--toolnames "tool1|tool2|tool3" 
+--vcfs "tool1.raw.vcf|tool2.raw.vcf|tool3.raw.vcf" 
+--prep-outfilenames "tool1.prepped.vcf|tool2.prepped.vcf|tool3.prepped.vcf"
+--normal-sname NORMAL_SAMPLENAME  
+--tumor-sname TUMOR_SAMPLENAME 
+-o final_merged.vcf 
+```
+
+***
+Quick details about the options used above:  
+`-d` : Directory where the  temporary files will be written   
+`-g` : Reference Genome in FASTA format  
+`--toolnames` : ordered piped list of somatic variant caller toolnames; To see the list of tool compatible with vcfMerger2, click [here](Variants_Callers_Compatible)   
+`--vcfs` : ordered piped list of [RAW VCFs](Glossary) from compatible somatic variant callers  
+`--prep-outfilenames` : ordered piped list of Intermediate names for the vcfMerger2-prepped VCFs  
+`--normal-sname` : Name of the Constitutional Sample as defined in at least one of the given Somatic RAW VCF      
+`--tumor-sname` : Name of the Tumor Sample as defined in at least one of the given Somatic RAW VCF  
+`-o` : Name of the Final Merged VCF  
+***
+
+
+See [OptionsAndArguments](OptionsAndArguments) for more details about the options and inputs
 
 
 ## vcfMerger2 Utilities and Additional Features
 
-Before merging the vcfs' data, each vcf file MUST be brought up to vcfMerger2 specifications. 
-These specs follow vcf specifications but has one specific requirement.
-The `FORMAT` fields must contain expected flags.
-
-vcfMerger2 team has provided scripts to bring vcfs up to vcfMerger2 specs. 
-So far, there are only few supported variant caller tools. See [Variant_Callers_Compatible](Variant_Callers_Compatible) wiki page    
-
-Beside the preparation of vcfs, vcfMerger2 tool provides: 
-- a way of creating venn diagrams or upset plots
+Beside Merging, vcfMerger2 tool provides additional features: 
+- preparing VCFs to get [vcfMerger2-prepped VCFs](Glossary) 
+- option to create venn diagrams or upset plots for the input VCFs
 - options to filter vcfs [advanced users]
 
+For more details on the additional features, click [here](Extra_Features)
 
 ### License
 vcfMerger2 is under MIT licence.
