@@ -125,11 +125,12 @@ For instance, the AR field may exist in ALL the given vcf in the FORMAT columns,
 So which one would the user preferably keep in the merged vcf? What tool does have your "liking" the most. This is where the precedence is used. It gives an order of preference for the tool when the variant is called 
 by more than one tool. This Precedence is subjective to the user.  
 
-**NOTE_2**: Ordering the Information in the piped-delimited arguments and/or given values  
+NOTE_2: Ordering the Information in the piped-delimited arguments and/or given values  
 The Order of information within the options `--vcfs`, `--toolnames`, `--precedence`, `--toolacronyms`, `--prep-outfilenames`, `--beds` 
 MUST be linked to each other; vcfMerger2 uses a 1-to-1 mapping between the piped-delimited information; The order must therefore be kept or vcfMErger2 may failed or output wrong information 
 for instance, `--toolnames "tool1|tool2|tool3" --vcfs "vcf1|vcf2|vcf3" --toolacronyms "a1|a2|a3"` means `tool1` will be match with `vcf1` and match with `a1` ; same for `tool2 <-> vcf2 <-> a2`, etc.  
 You MUST NOT swap the information otherwise the link between the data is disrupted; e.g., if `--vcfs ` is "vcf2|vcf3|vcf1", it will lead to errors or incorrect merging, as tool1 will be mapped to vcf2 and not vcf1.  
----                       
 
-[top](#OptionsAndArguments)
+---                    
+
+[top](Options_and_Arguments)

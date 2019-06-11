@@ -27,4 +27,4 @@ If your variant caller is not listed above, you can make their own `prep` script
  
  
  
- [top](./#Compatible_Variant_Callers)
+ [top](#Compatible_Variant_Callers)
