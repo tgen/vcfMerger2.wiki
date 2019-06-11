@@ -1,4 +1,6 @@
 
+#QuickStart
+
 The core utility and main purpose of that tool is to MERGE VCFs information into one VCF without losing any data from the input vcfs
 
 ### How to simply Merge VCFs

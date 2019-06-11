@@ -1,3 +1,4 @@
+# Installation
 
 # How to Install vcfMerger2
 You can install vcfMerger2 in three ways:

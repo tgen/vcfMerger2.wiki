@@ -21,7 +21,9 @@ if vcfMerger2 accepts RAW vcfs directly as inputs, this is because, in the backg
 vcfMerger2 can modify internally the given raw vcfs and update them to vcfMerger2 specs before merging;  
 To do so, vcfMerger2 Team developed scripts as utilities that can also be used independently of `vcfMerger2.py`.  
 Scripts have been developed for the above listed variant callers.  
-Upon request more tool can be added to the list as long as example of vcfs are given to the team.     
+If the variant caller is not listed above, users can make their own `prep` script for their tool then create a pull-request on github, 
+or open an issue with keyword `improvement` as first line in bloc text. 
+    
 
 ### Scripts to Prepare VCFs
 - To make  **somatic**  raw vcfs ready for vcfMerger2 merging step, the script `prep_vcf.sh` must be used  
