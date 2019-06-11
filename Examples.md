@@ -1,9 +1,13 @@
 
 # Examples
 
+**Note:** In all the following example, you must replace the values for each option with your own value(s); These are only examples
+and do not represent example you can run.
+
 ###### Example_1  
 ``` 
 vcfMerger2.py    
+-d ${DIROUT}
 -g hs37d5.fa  
 --toolnames "strelka2|mutect2|lancet|octopus" 
 --vcfs "./raw_tool_vcfs/strelka2.raw.vcf|./raw_tool_vcfs/mutect2.raw.vcf|./raw_tool_vcfs/lancet.raw.vcf|./raw_tool_vcfs/octopus.raw.vcf" 
@@ -15,7 +19,8 @@ vcfMerger2.py
 
 ###### Example_2
 ```
-vcfMerger2.py    
+vcfMerger2.py
+-d ${DIROUT}    
 -g ${REF_GENOME_FASTA_FILE}  
 --toolnames "strelka2|mutect2|lancet|octopus" 
 --vcfs "strelka2.vcfMerger2-upto-specs-vcf.vcf|mutect2.vcfMerger2-upto-specs-vcf.vcf|lancet.vcfMerger2-upto-specs-vcf.vcf|octopus.vcfMerger2-upto-specs-vcf.vcf" 
@@ -25,3 +30,69 @@ vcfMerger2.py
 --skip-prep-vcfs
 ```
 
+#### How to _**only**_ prepare the vcf files using vcfMerger2 ? [that means No Merging]
+Users can prepare tool-specific vcf by only running the sub-step of vcfMerger2 called `prep_vcf` independently. 
+The script called `prep_vcf.sh` allows you to specifically bring up to vcfMerger2-specs vcfs for the supported tools.
+This script can be called directly and run independently for each vcf and tool. 
+
+###### Example_2:  
+```
+prep_vcf.sh 
+--toolname lancet 
+--vcf ./test_data/raw_tool_vcfs/lancet.raw.vcf 
+-d ./test_data 
+-g ./ref_genome/grch37.22.fa
+``` 
+
+###### Example_3:  
+```
+prep_vcf.sh 
+--toolname lancet 
+--normal-sname NORMAL 
+--tumor-sname TUMOR 
+--vcf raw_tool_vcfs/lancet.raw.vcf 
+-g ref_genome/grch37.22.fa 
+-o lancet.prepped.vcf 
+--contigs-file ./contigs/contigs/txt
+```
+ 
+ **Note:**  `--contigs-file` allows you to add contigs to the vcf if contigs are missing in the vcf Header
+
+
+## Examples for Advanced Users
+###### Example_4 (ALPHA VERSION: Germline calls instead of somatic ; adding acronyms to reduce file size):  
+`vcfMerger2.py -g ${REF_GENOME}  --toolnames "haplotypecaller|freebayes|samtools" --vcfs "testFile_HC.100000lines.vcf|testFile_FB.100000lines.vcf|testFile_ST.100000lines.vcf" --prep-outfilenames "HC_prep.vcf|FB_prep.vcf|ST_prep.vcf" --germline  --germline-snames "HAPI_0001_000001_OV_Whole_T1_TSWGS_A28333" -o "merged_germline_calls_3tools.vcf" -a "HC|FB|ST"`
+
+###### Example_5 (using filtering options [here both filtering options are being used]):
+```
+vcfMerger2.py 
+--toolnames "strelka2|mutect2|lancet|octopus" 
+--vcfs "strelka2.somatic.snvs_indels.vcf|mutect2.somatic.snvs_indels.FiltMutCallsTool.vcf|lancet.commpressed.somatic.snvs_indels.vcf.gz|octopus.legacy.vcf" 
+--normal-sname "COLO829_C2" 
+--tumor-sname "COLO829_T1"  
+-g ${REF_GENOME_FASTA_FILE} 
+-o colo829.merged.vcf 
+--path-jar-snpsift /tools/snpEff/4.3/snpEff/SnpSift.jar 
+--filter-by-pass 
+--prep-outfilenames "SLK.prep.vcf|MUT.prepped.vcf|LAN.prepped.vcf|OCT_prepped.vcf"  
+--filter "( GEN[0].DP>=10 && GEN[0].DP>=10 ) && ( GEN[0].AR<=0.02 && GEN[1].AR >= 0.05 )" 
+--do-venn
+```
+
+###### Example_6 (same as Example_5, but each vcf is filtered independently using different Field or flags ):
+```
+vcfMerger2.py 
+--toolnames "strelka2|mutect2|lancet|octopus" 
+--vcfs "strelka2.somatic.snvs_indels.vcf|mutect2.somatic.snvs_indels.FiltMutCallsTool.vcf|lancet.commpressed.somatic.snvs_indels.vcf.gz|octopus.legacy.vcf" 
+--normal-sname "COLO829_C2" 
+--tumor-sname "COLO829_T1"  
+-g ${REF_GENOME_FASTA_FILE} 
+-o colo829.merged.vcf 
+--path-jar-snpsift /tools/snpEff/4.3/snpEff/SnpSift.jar 
+--filter-by-pass 
+--prep-outfilenames "SLK.prep.vcf|MUT.prepped.vcf|LAN.prepped.vcf|OCT_prepped.vcf"  
+--filter "( GEN[0].DP>=10 && QSS>0.5 )|(GEN[0].DP>=10 && MUT>2 )|( GEN[0].AR<=0.02 && GEN[1].AR>=0.5 )|(GEN[1].AR >= 0.05 )" 
+--do-venn
+```
+
+**Note:** In Example_6 `--filter` is a piped-delimited list with one filtering per tool ;    

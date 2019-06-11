@@ -26,10 +26,10 @@ These specs follow vcf specifications but has one specific requirement.
 The `FORMAT` fields must contain expected flags.
 
 vcfMerger2 team has provided scripts to bring vcfs up to vcfMerger2 specs. 
-So far, there are only few supported variant caller tools. See [Variant_Callers_Compatible](#VCFs_Compatible_Variant_Callers) wiki page    
+So far, there are only few supported variant caller tools. See [Variant_Callers_Compatible](../#VCFs_Compatible_Variant_Callers) wiki page    
 
 Beside the preparation of vcfs, vcfMerger2 tool provides: 
-- a way of creating venn diagrams or upset plot
+- a way of creating venn diagrams or upset plots
 - options to filter vcfs [advanced users]
 
 

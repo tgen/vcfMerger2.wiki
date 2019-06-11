@@ -32,4 +32,3 @@ or open an issue with keyword `improvement` as first line in bloc text.
 These scripts can be found in the folders `prep_vcfs` and `prep_vcfs_germline` respectively  
 
 Usage Examples can be found in the Examples page;  
-
