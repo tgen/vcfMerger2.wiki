@@ -110,7 +110,7 @@ vcfMerger2.py
 --do-venn
 ```
 
-###### Example_7 (same as Example_6, but each vcf is filtered independently using different Field or flags ):
+###### Example_7 (same as Example_6, but each vcf is filtered independently using different field or flags ):
 ```
 vcfMerger2.py 
 --toolnames "strelka2|mutect2|lancet|octopus" 
@@ -126,11 +126,12 @@ vcfMerger2.py
 --do-venn
 ```
 
-**Note:** In Example_7 `--filter` is a piped-delimited list with one filtering per tool ;    
+**Note:** Compared to Example_6, in Example_7 `--filter` is a piped-delimited list with one filtering per tool ; 
+In Example_6, The same filter is apply to ALL the VCFs, requiring that the ALL VCFs MUST have the same fields and/or flags;    
 
 
 ___
-#### MORE EXAMPLES TO COME SOON
+#### SOON MORE EXAMPLES TO COME 
 ___ 
 
 [top](#Examples)
