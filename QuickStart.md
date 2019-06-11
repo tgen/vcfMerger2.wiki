@@ -11,8 +11,6 @@ The easiest way to use vcfMerger2 is:
 1. to call on the `vcfMerger2.py` script in `bin` directory (normally in your `PATH`; ( See [Installation](Installation) )
 2. to use somatic [RAW VCFs](Glossary) from different variant caller as inputs
 
-
-
 ### Inputs are [RAW VCFs](Glossary)
 
 ###### Example_1  
@@ -27,7 +25,6 @@ vcfMerger2.py
 --tumor-sname TUMOR_SAMPLENAME 
 -o merged.vcf 
 ```
-
 
 ***
 quick details about the options used above:  

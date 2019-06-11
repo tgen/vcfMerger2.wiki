@@ -2,10 +2,11 @@
 # VCFs_Compatible_Variant_Callers
 
 ### Somatic Variant Callers
+
 - lancet
 - mutect2
-- strelka2
-- verdictjava
+- strelka2 ()
+- verdictjava (v1.6.0)
 
 ### Germline Variant Callers
 - deepvariant
@@ -27,7 +28,7 @@ or open an issue with keyword `improvement` as first line in bloc text.
 
 #### Independent Scripts to Prepare VCFs
 - To make  **somatic**  raw vcfs ready for vcfMerger2 merging step, the script `prep_vcf.sh` must be used  
-- To make  **germline**  raw vcfs ready for vcfMerger2 merging step, use `prep_vcf_germline.sh`  
+- To make  **germline**  raw vcfs ready for vcfMerger2 merging step, use `prep_vcf_germline.sh`  (features will be available later)
 
 These scripts can be found in the folders `prep_vcfs` and `prep_vcfs_germline` respectively  
 

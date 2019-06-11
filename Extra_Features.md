@@ -1,14 +1,15 @@
 
 # Extra_Features
 
-Note: This section is for Advanced Users
+**Note:** This section is for Advanced Users
 # vcfMerger2 Additional Features
 
 The Core of vcfMerger2 is to merge 2 to N vcfs into one vcf without losing any data from all the vcfs.
 If this feature was the main driver for creating this tool, additional features have been implemented.
-- making venn diagrams
-- filtering raw vcfs by PASS only when raw vcfs are the inputs.
-- filtering prepped vcfs before merging if variant-caller-specific filtering is needed before merging
+- preparing vcf for merging (`prep_vcf.sh`)
+- making venn diagrams (`--do-venn`)
+- filtering raw vcfs by PASS only when raw vcfs are the inputs of vcfMerger2.py (`--filter-by-pass`).
+- filtering prepped vcfs before merging if variant-caller-specific filtering is needed before merging (`--filter`)
 
 Here a complete vcfMerger2 flowchart summary of the steps from raw vcfs to merged vcfs with filtering-prepped-filtering stages 
 
