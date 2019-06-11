@@ -30,6 +30,23 @@ vcfMerger2.py
 --skip-prep-vcfs
 ```
 
+___
+The most important feature in the Example_2 command above is the type of input vcf that *must* be used. 
+"vcfMerger2-prepped-ready" or "vcfMerger2-Ready" is the most important term here (see Glossary). This means all the inputs VCFs must be to specs before merging.
+This implies:
+* vcfs must already be to VCF specifications version v4.2 or later 
+* vcf must contain the contigs information in the header (same list of contig in each vcf is best)
+* vcfs must have the following fields/flags present in the FORMAT columns:
+  * GT 
+  * DP
+  * AD
+  * AR*
+
+
+*AR is often called AF in some VCFs; you can then rename the flag, or add the AR flag manually based on the AF value or recalculate it from the AD flag
+___
+
+
 #### How to _**only**_ prepare the vcf files using vcfMerger2 ? [that means No Merging]
 Users can prepare tool-specific vcf by only running the sub-step of vcfMerger2 called `prep_vcf` independently. 
 The script called `prep_vcf.sh` allows you to specifically bring up to vcfMerger2-specs vcfs for the supported tools.

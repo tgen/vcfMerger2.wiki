@@ -14,8 +14,8 @@
 - samtools
 - strelka2
 
-
-### How to make vcfMerger2-ready VCFs independently 
+___
+#### How to make vcfMerger2-ready VCFs independently 
 
 if vcfMerger2 accepts RAW vcfs directly as inputs, this is because, in the background, 
 vcfMerger2 can modify internally the given raw vcfs and update them to vcfMerger2 specs before merging;  
@@ -25,7 +25,7 @@ If the variant caller is not listed above, users can make their own `prep` scrip
 or open an issue with keyword `improvement` as first line in bloc text. 
     
 
-### Scripts to Prepare VCFs
+#### Independent Scripts to Prepare VCFs
 - To make  **somatic**  raw vcfs ready for vcfMerger2 merging step, the script `prep_vcf.sh` must be used  
 - To make  **germline**  raw vcfs ready for vcfMerger2 merging step, use `prep_vcf_germline.sh`  
 
