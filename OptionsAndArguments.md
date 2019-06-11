@@ -8,7 +8,7 @@
 ##### required arguments:  
   `--vcfs VCFS`         List of vcfs file delimited by DELIM character;
                         default DELIM is "|" (piped character) ; if needed re-
-                        assign DELIM using --delim option
+                        assign DELIM using --delim option;  The PATH to the VCFs can be relative or absolute.
                          
   `--toolnames TOOLNAMES` 
                         List of vcfs file delimited by DELIM character;
@@ -22,20 +22,21 @@
                      
   `--prep-outfilenames PREP_OUTFILENAMES` 
                         delim-separated names to the tool-specific prepared
-                        vcf files; Important: This option is Mandatory ONLY and ONLY if the inputs vcfs are "RAW" vcfs.
+                        vcf files; Important: This option is Mandatory ONLY and ONLY if the inputs vcfs are "RAW" vcfs. 
+                        The PATH to the VCFs can be relative or absolute. If only the name is given, the vcf will be written in 
+                        either the current working directory or in the directory defined using the option `-d`. 
                         See [Example_1](https://github.com/tgen/vcfMerger2/wiki/Examples#Example_1) and see [QuickStart](https://github.com/tgen/vcfMerger2/wiki/QuickStart#QuickStart) section.
                         
   `-o MERGED_VCF_OUTFILENAME, --merged-vcf-outfilename MERGED_VCF_OUTFILENAME` 
-                        outfilename for the merge vcf (can be relative or full
-                        path)
+                        outfilename for the merge vcf (path can be relative or absolute; if name only, merged file will be written in working directory)
 
 ##### additional required arguments if merging SOMATIC VCFs:                         
                       
   `--tumor-sname TUMOR_SNAME` 
-                        expected name of tumor sample in vcf file (already present in VCF; mostly used to make sure of the right column)
+                        expected name of tumor sample in vcf file (already present in VCF; used to make sure of the right column)
   
   `--normal-sname NORMAL_SNAME`
-                        expected name of normal sample in vcf file (already present in VCF; mostly used to make sure of the right column)
+                        expected name of normal sample in vcf file (already present in VCF; used to make sure of the right column)
    
 
 ##### optional arguments: 
@@ -104,7 +105,11 @@
 
  `--do-venn`    Will make a Venn diagram using the vcf files provided to the merging step. This is a simple vennDiagram. 
  
+ `--venn-title` Add a custom title to the Venn; Default is empty string
+ 
   `-d DIR_OUT, --dir-out DIR_OUT, --dir-temp DIR_OUT`  directory where the temporary files and/or outputs of vcfMerger2 will be written
+  
+  `--delete-temps`        if set, temporary files created during the "prep_vcf" stage will be deleted
 
  
  `--beds `      If the user already have the data in bed format to make the Venn Diagram, the user can provide these bed files here; The number of bed files MUST be the same as the number of toolnames and VCFs files. 
