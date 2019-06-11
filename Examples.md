@@ -27,7 +27,8 @@ If you do so, vcfMerger2 will fail.
 <br></br>
 <br></br>
 ***
-The following commands and examples are given as examples for an advanced use of vcfMerger2 
+#### The following commands and examples are given as examples for an advanced use of vcfMerger2
+
 ###### Example_2
 ```
 vcfMerger2.py
@@ -41,21 +42,20 @@ vcfMerger2.py
 --skip-prep-vcfs
 ```
 
-This example is used in the case you already have [vcfMerger2-prepped VCFs](Glossary) to merge and therefore want to skip the vcfMerger2-embedded prep stage, hence the use of the option `--skip-prep`.
+This example is used in the case you already have [vcfMerger2-prepped VCFs](Glossary) to merge and therefore want to skip the vcfMerger2-embedded prep stage; hence the use of the option `--skip-prep`.
 ___
 The most important feature in the Example_2 command above is the type of input vcf that *must* be used. 
-"vcfMerger2-prepped" ( or aka vcfMerger2-prepped-ready" or aka "vcfMerger2-ready") is the most important term here (see [Glossary](Glossary)). This means all the inputs VCFs must be to specs before merging.
+"vcfMerger2-prepped" ( or aka vcfMerger2-prepped-ready" or aka "vcfMerger2-ready") is the most important term here (see [Glossary](Glossary)). 
+This means all the inputs VCFs **must** be to specs **before merging**.  
 This implies:
-* vcfs must already be to VCF specifications version v4.2 or later 
+* vcfs must already be to VCF specifications version v4.2 or later
+* vcf must be decomposed and have only one variant per line; Multi-Allelic Variants must be Decomposed. 
 * vcf must contain the contigs information in the header (same list of contig in each vcf is best)
 * vcfs must have the following fields/flags present in the FORMAT columns:
-  * GT 
-  * DP
-  * AD
-  * AR*
-
-
-*AR is **A**llele **R**atio of the first ALT allele
+  * **GT**  &nbsp; &nbsp; (**G**eno**T**ype must be of format 0/0, 0/1, or 1/0 as we have decomposed the RAW VCF)
+  * **DP**  &nbsp; &nbsp; (Total **D**e**P**th represented by 1 integer value)
+  * **AD**  &nbsp; &nbsp; (**A**llele **D**epth for reference REF and first ALT allele)
+  * **AR**  &nbsp; &nbsp; (**A**llele **R**atio of the first ALT allele)
 ___
 
 
@@ -91,7 +91,6 @@ prep_vcf.sh
  **Note:**  `--contigs-file` allows you to add contigs to the vcf if contigs are missing in the header of the RAW vcf
 
 
-## Examples for Advanced Users
 ###### Example_5 (ALPHA VERSION: Germline calls instead of somatic ; adding acronyms to reduce file size):  
 `vcfMerger2.py -g ${REF_GENOME}  --toolnames "haplotypecaller|freebayes|samtools" --vcfs "testFile_HC.100000lines.vcf|testFile_FB.100000lines.vcf|testFile_ST.100000lines.vcf" --prep-outfilenames "HC_prep.vcf|FB_prep.vcf|ST_prep.vcf" --germline  --germline-snames "HAPI_0001_000001_OV_Whole_T1_TSWGS_A28333" -o "merged_germline_calls_3tools.vcf" -a "HC|FB|ST"`
 
