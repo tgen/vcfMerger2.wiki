@@ -1,5 +1,5 @@
 
-# VCFs_Compatible_Variant_Callers
+# Compatible Variant Callers
 
 ### Somatic Variant Callers
 

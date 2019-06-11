@@ -9,7 +9,7 @@ and do not represent example you can run.
 This Example represent the CORE example and easiest way to merge VCFs using vcfMerger2.
 ``` 
 vcfMerger2.py    
--d ${DIROUT}
+-d TempFiles
 -g hs37d5.fa  
 --toolnames "strelka2|mutect2|lancet|octopus" 
 --vcfs "./raw_tool_vcfs/strelka2.raw.vcf|./raw_tool_vcfs/mutect2.raw.vcf|./raw_tool_vcfs/lancet.raw.vcf|./raw_tool_vcfs/octopus.raw.vcf" 
@@ -19,22 +19,29 @@ vcfMerger2.py
 -o merged.vcf 
 ```
 
+**WARNING regarding [Example_1](#Example_1):**  
+* Only [RAW VCFs](Glossary) can be used with that command; You CANNOT use vcfMerger2-Ready VCFs or use a mix of RAW and vcfMerger2-Ready VCFs; 
+If you do so, vcfMerger2 will fail.
+
+
+<br></br>
+<br></br>
 ***
-***
-The following commands are given as examples for advanced use of vcfMerger2 mostly 
+The following commands and examples are given as examples for an advanced use of vcfMerger2 
 ###### Example_2
 ```
 vcfMerger2.py
 -d ${DIROUT}    
 -g ${REF_GENOME_FASTA_FILE}  
 --toolnames "strelka2|mutect2|lancet|octopus" 
---vcfs "strelka2.vcfMerger2-upto-specs-vcf.vcf|mutect2.vcfMerger2-upto-specs-vcf.vcf|lancet.vcfMerger2-upto-specs-vcf.vcf|octopus.vcfMerger2-upto-specs-vcf.vcf" 
+--vcfs "strelka2.vcfMerger2-prepped.vcf|mutect2.vcfMerger2-prepped.vcf|lancet.vcfMerger2-prepped.vcf|octopus.vcfMerger2-prepped.vcf" 
 --normal-sname NORMAL_SAMPLENAME  
 --tumor-sname TUMOR_SAMPLENAME
 -o merged.vcf
 --skip-prep-vcfs
 ```
 
+This example is used in the case you already have [vcfMerger2-prepped VCFs](Glossary) to merge and therefore want to skip the vcfMerger2-embedded prep stage, hence the use of the option `--skip-prep`.
 ___
 The most important feature in the Example_2 command above is the type of input vcf that *must* be used. 
 "vcfMerger2-prepped" ( or aka vcfMerger2-prepped-ready" or aka "vcfMerger2-ready") is the most important term here (see [Glossary](Glossary)). This means all the inputs VCFs must be to specs before merging.
@@ -48,7 +55,7 @@ This implies:
   * AR*
 
 
-*AR is often called AF in some VCFs; you can then rename the flag, or add the AR flag manually based on the AF value or recalculate it from the AD flag
+*AR is **A**llele **R**atio of the first ALT allele
 ___
 
 
@@ -59,11 +66,14 @@ This script can be called directly and run independently for each vcf and tool.
 
 ###### Example_3:  
 ```
-prep_vcf.sh 
+prep_vcf.sh
+-d DIR_PREPPED_VCFs
 --toolname lancet 
---vcf ./test_data/raw_tool_vcfs/lancet.raw.vcf 
--d ./test_data 
--g ./ref_genome/grch37.22.fa
+--normal-sname MySampleNameForNormal 
+--tumor-sname sampleNameForTumorSample 
+--vcf ./raw_tool_vcfs/lancet.raw.vcf 
+-g ./ref_genome/grch37.22.fa 
+-o lancet.prepped.vcf 
 ``` 
 
 ###### Example_4:  
@@ -78,7 +88,7 @@ prep_vcf.sh
 --contigs-file ./contigs/contigs/txt
 ```
  
- **Note:**  `--contigs-file` allows you to add contigs to the vcf if contigs are missing in the vcf Header
+ **Note:**  `--contigs-file` allows you to add contigs to the vcf if contigs are missing in the header of the RAW vcf
 
 
 ## Examples for Advanced Users
