@@ -1,11 +1,12 @@
 
+# Options_and_Arguments
 
 -----------
 
 ## Options to vcfMerger2.py 
 
 ##### required arguments:  
-  `--vcfs VCFS`           List of vcfs file delimited by DELIM character;
+  `--vcfs VCFS`         List of vcfs file delimited by DELIM character;
                         default DELIM is "|" (piped character) ; if needed re-
                         assign DELIM using --delim option
                          
@@ -22,7 +23,7 @@
   `--prep-outfilenames PREP_OUTFILENAMES` 
                         delim-separated names to the tool-specific prepared
                         vcf files; Important: This option is Mandatory ONLY and ONLY if the inputs vcfs are "RAW" vcfs.
-                        See Example in QuickStart Section.
+                        See [Example_1](https://github.com/tgen/vcfMerger2/wiki/Examples#Example_1) and see [QuickStart](https://github.com/tgen/vcfMerger2/wiki/QuickStart#QuickStart) section.
                         
   `-o MERGED_VCF_OUTFILENAME, --merged-vcf-outfilename MERGED_VCF_OUTFILENAME` 
                         outfilename for the merge vcf (can be relative or full
@@ -124,7 +125,7 @@ by more than one tool. This Precedence is subjective to the user.
 The Order of information within the options `--vcfs`, `--toolnames`, `--precedence`, `--toolacronyms`, `--prep-outfilenames`, `--beds` 
 MUST be linked to each other; vcfMerger2 uses a 1-to-1 mapping between the piped-delimited information; The order must therefore be kept or vcfMErger2 may failed or output wrong information 
 for instance, `--toolnames "tool1|tool2|tool3" --vcfs "vcf1|vcf2|vcf3" --toolacronyms "a1|a2|a3"` means `tool1` will be match with `vcf1` and match with `a1` ; same for `tool2 <-> vcf2 <-> a2`, etc.  
-You MUST NOT swap the information otherwise the link between the data is disrupted; if `--vcfs ` is "vcf2|vcf3|vcf1"; this inputs will lead to errors or incorrect merging. 
+You MUST NOT swap the information otherwise the link between the data is disrupted; if `--vcfs ` is "vcf2|vcf3|vcf1"; this type input will lead to errors or incorrect merging, as tool1 will be mapped to vcf2 and not vcf1. 
    ---                       
 
 

@@ -1,4 +1,6 @@
 
+# Examples
+
 ###### Example_1  
 ``` 
 vcfMerger2.py    

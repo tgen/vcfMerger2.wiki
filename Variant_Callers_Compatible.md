@@ -1,5 +1,5 @@
 
-## Compatible Variant Callers with vcfMerger2
+# VCFs_Compatible_Variant_Callers
 
 ### Somatic Variant Callers
 - lancet
