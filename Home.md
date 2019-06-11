@@ -13,10 +13,10 @@ vcfMerger2 takes either raw or vcfMerger2-ready vcfs from different variant call
 This merging process is the CORE of vcfMerger2 tool.
 
 ## vcfMerger2 Core Tool
-![flowchart](https://github.com/tgen/vcfMerger2/blob/master/images/images/vcfMerger2_Flowchart_Core_Functionality.rawVCF.png)
+![flowchart](https://github.com/tgen/vcfMerger2/blob/master/images/vcfMerger2_Flowchart_Core_Functionality.rawVCF.png)
 ###### This is the **CORE** functionnality of the vcfMerger2 tool
 ###### when user already has vcfMerger2-merge-ready VCFs, running vcfMerger2 executable is as easy as pie
-###### The example [Example_1](#Example_1) and [Example 2](#Example_2) in QuickStart section show you the two main cases you will encounter
+###### The example [Example_1](#Examples/Example_1) and [Example 2](#Examples/Example_2) in QuickStart section show you the two main cases you will encounter
  
 
 ## What are "up-to vcfMerger2-specifications vcfs" a.k.a vcfMerger2-ready vcfs?
