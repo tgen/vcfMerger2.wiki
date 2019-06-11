@@ -1,5 +1,5 @@
 
-#QuickStart
+# QuickStart
 
 The core utility and main purpose of that tool is to MERGE VCFs information into one VCF without losing any data from the input vcfs
 vcfMerger2 can merge from 2 to N VCFs files. 
@@ -30,7 +30,7 @@ vcfMerger2.py
 quick details about the options used above:  
 `-d` : Directory where the  temporary files will be written   
 `-g` : Reference Genome in FASTA format  
-`--toolnames` : ordered piped list of somatic variant caller toolnames; To see the list of tool compatible with vcfMerger2, click [here](Variants_Callers_Compatible)   
+`--toolnames` : ordered piped list of somatic variant caller toolnames; To see the list of tool compatible with vcfMerger2, click [here](Variant_Callers_Compatible)   
 `--vcfs` : ordered piped list of [RAW VCFs](Glossary) from compatible somatic variant callers  
 `--prep-outfilenames` : ordered piped list of Intermediate names for the vcfMerger2-prepped VCFs  
 `--normal-sname` : Name of the Constitutional Sample as defined in at least one of the given Somatic RAW VCF      
@@ -47,3 +47,4 @@ or
 `python3 vcfMerger2.py --help`
 
   
+[top](#QuickStart)

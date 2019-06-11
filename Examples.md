@@ -131,4 +131,6 @@ vcfMerger2.py
 
 ___
 #### MORE EXAMPLES TO COME SOON
-___
+___ 
+
+[top](#Examples)

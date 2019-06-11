@@ -61,3 +61,4 @@ Enumeration of the python modules' used while testing vcfMerger2 (associated ver
 - vt v0.57721 or up (tests done with v0.57721)
 - snpSift 4.3t or up (snpSift.jar ; tested with 4.2 and 4.3t)
 
+[top](#Installation)

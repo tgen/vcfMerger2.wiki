@@ -23,5 +23,8 @@ New fields or flags will not impact vcfMerger2
 ***
 ### What to do if your variant caller is not listed?
 If your variant caller is not listed above, you can make their own `prep` script for your tool and then create a pull-request on github to ask vcfMErger2 Team to add it,
- or open an issue with keyword `improvement` as first line in bloc text and provide a full [RAW VCF](Glossary) from your tool. 
+ or open an issue with keyword `improvement` as first line in bloc text and provide a full [RAW VCF](Glossary) from your tool.  
  
+ 
+ 
+ [top](#Compatible Variant Callers)

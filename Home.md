@@ -62,3 +62,4 @@ For more details on the additional features, click [here](Extra_Features)
 ### License
 vcfMerger2 is under MIT licence.
 
+[top](#What is vcfMerger2)

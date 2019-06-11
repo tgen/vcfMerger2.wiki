@@ -23,4 +23,4 @@ This step is embedded into the core of vcfMerger2;
 - `Prepare VCF`: Even though vcfMerger2 prepares vcfMerger2-prepped-ready VCFs in the background, vcfMerger2 provides a utility to prepare 
  manually and independently VCFs for merging; 
 
-
+[top](#Glossary)
