@@ -1,5 +1,5 @@
 
-# Compatible Variant Callers
+# Compatible_Variant_Callers
 
 ### Somatic Variant Callers
 
@@ -27,4 +27,4 @@ If your variant caller is not listed above, you can make their own `prep` script
  
  
  
- [top](#Compatible Variant Callers)
+ [top](./#Compatible_Variant_Callers)
