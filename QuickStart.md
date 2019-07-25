@@ -30,7 +30,7 @@ vcfMerger2.py
 quick details about the options used above:  
 `-d` : Directory where the  temporary files will be written   
 `-g` : Reference Genome in FASTA format  
-`--toolnames` : ordered piped list of somatic variant caller toolnames; To see the list of tool compatible with vcfMerger2, click [here](Variant_Callers_Compatible)   
+`--toolnames` : piped ordered list of somatic variant caller toolnames; To see the list of tools compatible with vcfMerger2, click [here](Variant_Callers_Compatible)   
 `--vcfs` : ordered piped list of [RAW VCFs](Glossary) from compatible somatic variant callers  
 `--prep-outfilenames` : ordered piped list of Intermediate names for the vcfMerger2-prepped VCFs  
 `--normal-sname` : Name of the Constitutional Sample as defined in at least one of the given Somatic RAW VCF      
