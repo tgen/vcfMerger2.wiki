@@ -28,7 +28,7 @@ vcfMerger2.py
 
 ***
 quick details about the options used above:  
-`-d` : Directory where the  temporary files will be written   
+`-d` : Directory where the temporary files will be written   
 `-g` : Reference Genome in FASTA format  
 `--toolnames` : piped ordered list of somatic variant caller toolnames; To see the list of tools compatible with vcfMerger2, click [here](Variant_Callers_Compatible)   
 `--vcfs` : ordered piped list of [RAW VCFs](Glossary) from compatible somatic variant callers  
@@ -46,5 +46,5 @@ To get the full list of options of vcfMerger2, run:
 or  
 `python3 vcfMerger2.py --help`
 
-  
+
 [top](#quickstart)
