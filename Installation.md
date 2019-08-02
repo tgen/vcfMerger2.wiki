@@ -31,7 +31,7 @@ or
 #### Python
 - python 3.6.0 or up  
 
-we only tested our vcfMerger2 tool with version 3.6.0 of Python ; feedback appreciated if you have succesfully use a different version of Python along with different newer versio of the python modules)
+we only tested our vcfMerger2 tool with version 3.6.0 of Python ; feedback appreciated if you have succesfully use a different version of Python along with different newer version of the python modules)
  ##### Python Modules 
 Enumeration of the python modules' used while testing vcfMerger2 (associated version in parenthesis)
 
