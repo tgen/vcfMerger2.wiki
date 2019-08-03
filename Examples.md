@@ -9,7 +9,7 @@ and do not represent example you can run.
 This Example represent the CORE example and easiest way to merge VCFs using vcfMerger2.
 ``` 
 vcfMerger2.py    
--d TempFiles
+-d DirTempFiles
 -g hs37d5.fa  
 --toolnames "strelka2|mutect2|lancet|octopus" 
 --vcfs "./raw_tool_vcfs/strelka2.raw.vcf|./raw_tool_vcfs/mutect2.raw.vcf|./raw_tool_vcfs/lancet.raw.vcf|./raw_tool_vcfs/octopus.raw.vcf" 
@@ -86,9 +86,11 @@ prep_vcf.sh
 -g ref_genome/grch37.22.fa 
 -o lancet.prepped.vcf 
 --contigs-file ./contigs/contigs/txt
+--bam ${TUMOR_BAM_FILE}
 ```
  
- **Note:**  `--contigs-file` allows you to add contigs to the vcf if contigs are missing in the header of the RAW vcf
+ **Note:**  `--contigs-file` allows you to add contigs to the vcf if contigs are missing in the header of the RAW vcf ;
+ Normally new variants callers have already added the correct contig line in the vcf header
 
 
 ###### Example_5 (ALPHA VERSION: Germline calls instead of somatic ; adding acronyms to reduce file size):  

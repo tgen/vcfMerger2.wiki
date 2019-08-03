@@ -31,6 +31,11 @@
                         either the current working directory or in the directory defined using the option `-d`. 
                         See [Example_1](Examples#Example_1) and see [QuickStart](QuickStart) section.
                         
+  
+  `--bams BAMS`         List of **TUMOR bams** used to call variants ; otherwise put empty_string as
+                        value for each tool; **Mandatory** for the Strelka2 tool in order to process with phASER.
+                        
+                        
   `-o MERGED_VCF_OUTFILENAME, --merged-vcf-outfilename MERGED_VCF_OUTFILENAME` 
                         outfilename for the merge vcf (path can be relative or absolute; if name only, merged file will be written in working directory)
 
@@ -63,10 +68,6 @@
                         in --toolnames; This list stipulates an order of precedence for the tools different from the 
                         default order given by the `--toolnames` list 
    
-
-  `--bams BAMS`          List of bams necessary for capturing contigs if not
-                        present in input vcf; otherwise put empty_string as
-                        value for each tool [maybe deprecated in future as ALL the vcfs MUST contain the exact same contigs in their headers (if not check you input vcfs and update them)]
                         
   `--contigs-file-for-vcf-header CONTIGS_FILE_FOR_VCF_HEADER`
                         List of contigs necessary for capturing adding them to

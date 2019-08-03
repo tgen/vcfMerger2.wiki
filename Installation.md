@@ -27,6 +27,7 @@ or
 - echo
 - find
 - sed 
+- xxd
 
 #### Python
 - python 3.6.0 or up  
@@ -60,5 +61,7 @@ Enumeration of the python modules' used while testing vcfMerger2 (associated ver
 - bedtools 2.26.0 or up (tested with 2.26.0)
 - vt v0.57721 or up (tests done with v0.57721)
 - snpSift 4.3t or up (snpSift.jar ; tested with 4.2 and 4.3t)
+- phASER v1.1.1 or up (test done with v1.1.1)
+
 
 [top](#Installation)
