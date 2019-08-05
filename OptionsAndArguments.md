@@ -40,7 +40,14 @@
                         expected name of tumor sample in vcf file (already present in VCF; used to make sure of the right column)
   
   `--normal-sname NORMAL_SNAME`
-                        expected name of normal sample in vcf file (already present in VCF; used to make sure of the right column)
+                        expected name of normal sample in vcf file (already present in VCF; used to make sure of the right column) 
+ 
+  `--bams BAMS`          List of bams necessary for capturing contigs if not
+                        present in input vcf; otherwise put empty_string as
+                        value for each tool [maybe deprecated in future as ALL the vcfs MUST contain the exact same contigs in their headers (if not check you input vcfs and update them)]
+
+
+
    
 
 ##### optional arguments: 
@@ -62,11 +69,7 @@
                         sorted delim-separated list of the toolnames as listed
                         in --toolnames; This list stipulates an order of precedence for the tools different from the 
                         default order given by the `--toolnames` list 
-   
-
-  `--bams BAMS`          List of bams necessary for capturing contigs if not
-                        present in input vcf; otherwise put empty_string as
-                        value for each tool [maybe deprecated in future as ALL the vcfs MUST contain the exact same contigs in their headers (if not check you input vcfs and update them)]
+  
                         
   `--contigs-file-for-vcf-header CONTIGS_FILE_FOR_VCF_HEADER`
                         List of contigs necessary for capturing adding them to
@@ -107,9 +110,9 @@
 
 `--path-jar-snpsift`    FULL PATH to the SnpSift JAR file MUST be provided if any of the filter option is used.  
 
- `--do-venn`    Will make a Venn diagram using the vcf files provided to the merging step. This is a simple vennDiagram. 
+ `--do-venn`    Will make a Venn diagram using the vcf files provided to the merging step. This is a simple vennDiagram; if list <=4, venn ; if list>=5, upset plot selected [hardcoded]. 
  
- `--venn-title` Add a custom title to the Venn; Default is empty string
+ `--venn-title` Add a custom title to the Venn; Works only with "venn" module and not "upset" [this is intervene issue, not vcfMerger2];  Default is empty string.
  
   `-d DIR_OUT, --dir-out DIR_OUT, --dir-temp DIR_OUT`  directory where the temporary files and/or outputs of vcfMerger2 will be written
   
