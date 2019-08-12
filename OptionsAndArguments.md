@@ -42,7 +42,7 @@
   `--normal-sname NORMAL_SNAME`
                         expected name of normal sample in vcf file (already present in VCF; used to make sure of the right column) 
  
-  `--bams BAMS`          List of bams necessary for capturing contigs if not
+  `--bams BAMS`         List of Full Path bams necessary for capturing contigs if not
                         present in input vcf; otherwise put empty_string as
                         value for each tool [maybe deprecated in future as ALL the vcfs MUST contain the exact same contigs in their headers (if not check you input vcfs and update them)]
 
