@@ -38,7 +38,7 @@ Enumeration of the python modules' used while testing vcfMerger2 (associated ver
 
 ###### non Built-in
     - cyvcf2 (0.8.4)
-    - intervene (0.6.4)
+    - intervene (0.6.4) [implies you also must install R packages UpSetR and VennDiagram]
     - argparse (1.1)
     - json (2.0.9)
     - logging (0.5.1.2)
