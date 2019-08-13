@@ -32,13 +32,13 @@ or
 #### Python
 - python 3.6.0 or up  
 
-we only tested our vcfMerger2 tool with version 3.6.0 of Python ; feedback appreciated if you have succesfully use a different version of Python along with different newer version of the python modules)
+we only tested our vcfMerger2 tool with version 3.6.0 of Python; feedback appreciated if you have successfully used a different version of Python along with a different newer version of the python modules)
  ##### Python Modules 
 Enumeration of the python modules' used while testing vcfMerger2 (associated version in parenthesis)
 
 ###### non Built-in
     - cyvcf2 (0.8.4)
-    - intervene (0.6.4) [implies you also must install R packages UpSetR and VennDiagram]
+    - intervene (0.6.4) [implies you also must install R packages UpSetR (tested with version v1.3.3) ]
     - argparse (1.1)
     - json (2.0.9)
     - logging (0.5.1.2)
