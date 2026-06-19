@@ -28,6 +28,7 @@ or
 - find
 - sed 
 - xxd
+- rsync
 
 #### Python
 - python 3.6.0 or up  
